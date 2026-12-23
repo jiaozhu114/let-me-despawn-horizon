@@ -1,0 +1,20 @@
+Checking 12 mods
+3dskinlayers was left out of this build: 3dskinlayers's package was made by an older tool and doesn't say what it uses, so it works on another Horizon version only. Its author can rebuild it with the current mod tools. It comes back when its author makes a version for this game.
+continuity was left out of this build: continuity's package was made by an older tool and doesn't say what it uses, so it works on another Horizon version only. Its author can rebuild it with the current mod tools. It comes back when its author makes a version for this game.
+easymagic was left out of this build: Made for another Horizon version only: it changes the game's own code, so it works on exactly that build. It comes back when its author makes a version for this game.
+jei_hzn was left out of this build: Made for another Horizon version; this instance runs the Dec 13 update. Since then the game changed 4 things jei_hzn uses; details are in the build log. It comes back when its author makes a version for this game.
+sound_physics_remastered was left out of this build: sound_physics_remastered's package was made by an older tool and doesn't say what it uses, so it works on another Horizon version only. Its author can rebuild it with the current mod tools. It comes back when its author makes a version for this game.
+visuality was left out of this build: Made for another Horizon version only: it changes the game's own code, so it works on exactly that build. It comes back when its author makes a version for this game.
+Checking 6 mods
+Using the mod tools for the Dec 13 update kept from an earlier build
+Prebuilt game: only the mods compile (optimized)
+Compiling the mods against the prebuilt game
+Compiling ambientsounds (1 of 6)
+Compiling appleskin_hzn (2 of 6)
+Compiling chat_heads (3 of 6)
+Compiling fallingleaves (4 of 6)
+Compiling let_me_despawn (5 of 6)
+Compiling tectonic (6 of 6)
+Installing the build
+Your mods are built (took 5 s).
+native-7ec3f5b-b9c14567d859 built and selected for its instance.
