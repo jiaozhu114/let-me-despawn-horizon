@@ -125,6 +125,13 @@ impl Hooks for Mod {
 /// them: beyond the category's despawn distance from every player, or idle past
 /// 600 ticks with the 1-in-800 roll landing and no player within 32 blocks.
 fn vanilla_would_despawn(host: &dyn Host, mob: &MobRef, entity: EntityRef) -> bool {
+    // `Mob.removeWhenFarAway` is false for animals, so vanilla never discards a
+    // horse or a wolf this way, and taming one sets the persistence flag. The
+    // mod API has no call for that predicate, and only monsters pick up gear, so
+    // the check stays with them.
+    if entity.classification(host) != Some(MobCategory::Monster) {
+        return false;
+    }
     let Some(level) = entity.level(host) else {
         return false;
     };
@@ -143,12 +150,8 @@ fn vanilla_would_despawn(host: &dyn Host, mob: &MobRef, entity: EntityRef) -> bo
         return false;
     }
 
-    // `MobCategory.getDespawnDistance`: 64 for water ambient, 128 for the rest.
-    let despawn = match entity.classification(host) {
-        Some(MobCategory::WaterAmbient) => 64.0,
-        _ => 128.0,
-    };
-    if nearest > despawn * despawn {
+    // `MobCategory.getDespawnDistance` for MONSTER.
+    if nearest > 128.0 * 128.0 {
         return true;
     }
 
