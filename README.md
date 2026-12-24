@@ -1,5 +1,7 @@
 # Let Me Despawn for Horizon
 
+English | [中文](README.zh.md)
+
 A Horizon port of the mod **`let-me-despawn`** by **frikinjay** —
 <https://github.com/frikinjay/let-me-despawn> — LGPL-3.0, behaviour for behaviour.
 
